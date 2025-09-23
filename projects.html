@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects</title>
+  <link rel="stylesheet" href="styles/portfolio.css">
+  <style>
+    /* Buttons inside projects */
+.project-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.page-header h2{
+    color: #ff6600;
+}
+
+.projects{
+  min-height: 75vh;
+}
+.btn-orange {
+  display: inline-block;
+  background: #ff6600;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.btn-orange:hover {
+  background: #e55b00;
+}
+
+.btn-gray {
+  display: inline-block;
+  background: #444;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.btn-gray:hover {
+  background: #222;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+    <!-- Header/Navbar -->
+  <header>
+  <nav class="navbar">
+    <h1 class="logo">
+      <span style="color: #ff6600;">Emma</span><span style="color: #fff;">.Dev</span>
+    </h1>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <a href="cv/Emmanuel_Omondi_CV.pdf" class="btn-contact" download>Download CV</a>
+    </ul>
+
+    <div class="menu-toggle" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+
+  <!-- Projects Section -->
+   <section class="page-header">
+    <h2>My Projects</h2>
+  </section>
+  <section class="projects">
+    <!-- Project 1 -->
+    <div class="project-card">
+      <h3>Freelancer Payment Tracker</h3>
+      <p>A web tool for freelancers to track their payments and manage clients efficiently.</p>
+      <div class="project-links">
+        <a href="#" class="btn-orange">Live Demo</a>
+        <a href="#" class="btn-gray">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <h3>Music Streaming Usage Tracker</h3>
+      <p>A platform to track how people use different music streaming apps with analytics.</p>
+      <div class="project-links">
+        <a href="#" class="btn-orange">Live Demo</a>
+        <a href="#" class="btn-gray">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <h3>Upskilling & Awareness Platform</h3>
+      <p>A community forum where people share experiences, seek help, and find job opportunities.</p>
+      <div class="project-links">
+        <a href="#" class="btn-orange">Live Demo</a>
+        <a href="#" class="btn-gray">GitHub</a>
+      </div>
+    </div>
+  </section>
+    <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="social-media">
+          <h3>Follow Me</h3>
+          <a href="https://facebook.com" target="_blank">Facebook</a> |
+          <a href="https://twitter.com" target="_blank">Twitter</a> |
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+          <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+        <div class="contact-info">
+          <h3>Contact Me</h3>
+          <p>Email: <a href="mailto:omondi391@gmail.com">omondi391@gmail.com</a></p>
+          <p>Phone: +254 703 620 639</p>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Emmanuel Omondi. All Rights Reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <script>
+  // Toggle mobile menu
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
