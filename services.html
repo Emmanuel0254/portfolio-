@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Emmanuel</title>
+  <link rel="stylesheet" href="styles/portfolio.css">
+  <style>
+    /* Services Page */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.service-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.service-card h3 {
+  margin-bottom: 1rem;
+  color: #ff6600;
+}
+
+.service-card p {
+  color: #555;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+   <nav class="navbar">
+    <h1 class="logo">
+      <span style="color: #ff6600;">Emma</span><span style="color: #fff;">.Dev</span>
+    </h1>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <a href="cv/Emmanuel_Omondi_CV.pdf" class="btn-contact" download>Download CV</a>
+    </ul>
+
+    <div class="menu-toggle" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+
+  <!-- Services Page -->
+  <section class="page-header">
+    <h2>My Services</h2>
+    <p>Here are the services I offer to help you build your digital presence.</p>
+  </section>
+
+  <section class="services-grid">
+    <div class="service-card">
+      <h3>Web Design</h3>
+      <p>Beautiful, modern, and user-friendly designs that match your brand identity.</p>
+    </div>
+    <div class="service-card">
+      <h3>Graphics Design</h3>
+      <p>Beautiful, modern, and user-friendly designs that match your brand identity.</p>
+    </div>
+    <div class="service-card">
+      <h3>Video Editing</h3>
+      <p>Beautiful, modern, and user-friendly designs that match your brand identity.</p>
+    </div>
+    <div class="service-card">
+      <h3>Frontend Development</h3>
+      <p>Responsive and interactive websites built using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="service-card">
+      <h3>Website Maintenance</h3>
+      <p>Keep your site up-to-date, secure, and running smoothly at all times.</p>
+    </div>
+    <div class="service-card">
+      <h3>Software Engineering</h3>
+      <p>Improve your site’s visibility on search engines to attract more visitors.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="social-media">
+          <h3>Follow Me</h3>
+          <a href="https://facebook.com" target="_blank">Facebook</a> |
+          <a href="https://twitter.com" target="_blank">Twitter</a> |
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+          <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+        <div class="contact-info">
+          <h3>Contact Me</h3>
+          <p>Email: <a href="mailto:omondi391@gmail.com">omondi391@gmail.com</a></p>
+          <p>Phone: +254 703 620 639</p>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Emmanuel Omondi. All Rights Reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+   <script>
+  // Toggle mobile menu
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
