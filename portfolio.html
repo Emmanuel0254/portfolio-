@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Emmanuel Omondi</title>
+  <link rel="stylesheet" href="styles/portfolio.css">
+  <style>
+    /* ---------------- ABOUT PAGE ---------------- */
+
+/* About Section */
+.about {
+    max-width: 1200px;
+    margin: 3rem auto;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.about-text p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+/* Vision & Values Section */
+.vision-values {
+    background: #f9f9f9;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.vision-values h3 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #ff6600;
+}
+
+.values-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.value-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    flex: 1 1 280px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.value-card h4 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.value-card ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    color: #555;
+}
+
+/* Clients Section */
+.clients {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.clients h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ff6600;
+}
+
+.clients p {
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.client-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.client-logos img {
+    max-width: 120px;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.client-logos img:hover {
+    filter: grayscale(0);
+    transform: scale(1.1);
+}
+  </style>
+</head>
+<body>
+    <!-- Header/Navbar -->
+  <header>
+  <nav class="navbar">
+    <h1 class="logo">
+      <span style="color: #ff6600;">Emma</span><span style="color: #fff;">.Dev</span>
+    </h1>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <a href="cv/Emmanuel_Omondi_CV.pdf" class="btn-contact" download>Download CV</a>
+    </ul>
+
+    <div class="menu-toggle" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+  <!-- Page Header -->
+  <section class="page-header">
+    <h2>About Me</h2>
+    <p>Get to know who I am — my journey, vision, and values.</p>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="about-image">
+      <img src="images/hannah.jpg.png" alt="Emmanuel's Photo">
+    </div>
+    <div class="about-text">
+      <h3>Hello, I’m <span class="highlight">Emmanuel Omondi</span></h3>
+      <p>
+        I am a passionate <strong>Frontend Developer</strong> with a love for creating 
+        clean, responsive, and user-friendly websites. My journey into tech started 
+        with curiosity and has grown into a career where I help businesses and individuals 
+        establish their online presence.
+      </p>
+      <p>
+        Over the years, I’ve worked on personal projects, collaborated with clients, 
+        and sharpened my skills in HTML, CSS, JavaScript, and modern frontend tools.  
+        I believe in continuous learning and strive to stay updated with the latest 
+        technologies to deliver high-quality work.
+      </p>
+    </div>
+  </section>
+
+  <!-- Vision & Values -->
+  <section class="vision-values">
+    <h3>My Vision & Values</h3>
+    <div class="values-container">
+      <div class="value-card">
+        <h4>Vision</h4>
+        <p>To build impactful digital solutions that empower businesses and individuals while continuously growing as a developer.</p>
+      </div>
+      <div class="value-card">
+        <h4>Values</h4>
+        <ul>
+          <li>Integrity</li>
+          <li>Excellence</li>
+          <li>Creativity</li>
+          <li>Collaboration</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- People/Clients -->
+  <section class="clients">
+    <h3>People I’ve Worked With</h3>
+    <p>Here are some of the individuals and businesses I’ve collaborated with:</p>
+    <div class="client-logos">
+      <img src="images/client1.png" alt="Client 1">
+      <img src="images/client2.png" alt="Client 2">
+      <img src="images/client3.png" alt="Client 3">
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="social-media">
+          <h3>Follow Me</h3>
+          <a href="https://facebook.com" target="_blank">Facebook</a> |
+          <a href="https://twitter.com" target="_blank">Twitter</a> |
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+          <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+        <div class="contact-info">
+          <h3>Contact Me</h3>
+          <p>Email: <a href="mailto:omondi391@gmail.com">omondi391@gmail.com</a></p>
+          <p>Phone: +254 703 620 639</p>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Emmanuel Omondi. All Rights Reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  // Toggle mobile menu
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
